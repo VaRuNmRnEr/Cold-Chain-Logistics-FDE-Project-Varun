@@ -133,7 +133,7 @@ if app_mode == "🧊 Dispatch Console":
     # ------------------------------------------
     # TAB 1: CHAT UI & AGENT EXECUTION
     # ------------------------------------------
-    st.title("Cold-Chain Incident Control Dashboard built by varun")
+    st.title("Cold-Chain Incident Control Dashboard built by VarunMRN")
     st.caption("Production Data Engineering Pipeline • Real-Time Decision Optimization Platform")
 
     for entry in st.session_state.ui_messages:
